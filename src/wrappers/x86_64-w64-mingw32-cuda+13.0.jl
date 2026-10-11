@@ -3,11 +3,12 @@ export libcutensor, libcutensorMg
 
 using CUDA_Runtime_jll
 using CompilerSupportLibraries_jll
+using MSVCRuntime_jll
 JLLWrappers.@generate_wrapper_header("CUTENSOR")
 JLLWrappers.@declare_library_product(libcutensor, "cutensor.dll")
 JLLWrappers.@declare_library_product(libcutensorMg, "cutensorMg.dll")
 function __init__()
-    JLLWrappers.@generate_init_header(CUDA_Runtime_jll, CompilerSupportLibraries_jll)
+    JLLWrappers.@generate_init_header(CUDA_Runtime_jll, CompilerSupportLibraries_jll, MSVCRuntime_jll)
     JLLWrappers.@init_library_product(
         libcutensor,
         "bin\\cutensor.dll",
