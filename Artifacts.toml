@@ -1,65 +1,65 @@
 [[CUTENSOR]]
 arch = "x86_64"
 cuda = "12.0"
-git-tree-sha1 = "47a56ad2892e1fcc6f1c8158de9f25f089bbc327"
+git-tree-sha1 = "29aeaf6c28d2d704c5796c6f919071869f2d1b6e"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUTENSOR.download]]
-    sha256 = "0d8ba8314bb44fa9e9bf5bbfdb684cd17306c88a764fadd66f70aabff342080f"
-    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.8.1+1/CUTENSOR.v2.8.1.x86_64-linux-gnu-cuda+12.0.tar.gz"
+    sha256 = "e34f5723e85402f35047e09bf7e1f307592a3860a7bb02fd577b97e3387986da"
+    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.x86_64-linux-gnu-cuda+12.0.tar.gz"
 [[CUTENSOR]]
 arch = "aarch64"
 cuda = "12.0"
 cuda_platform = "sbsa"
-git-tree-sha1 = "9d505d9b32eb9f91a1d3e2951063c4e520f59d0b"
+git-tree-sha1 = "f56b0c3df6f7a3ea36693552c6cc94473a70aa42"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUTENSOR.download]]
-    sha256 = "d905f806332e16b8788595bba26e06a76e61d4414a87269376ae0b53d6639f14"
-    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.8.1+1/CUTENSOR.v2.8.1.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
+    sha256 = "363e1939e7a9c02d60f27361d0c167265364f71707d29e348fbd1dace55dba9d"
+    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.aarch64-linux-gnu-cuda_platform+sbsa-cuda+12.0.tar.gz"
 [[CUTENSOR]]
 arch = "x86_64"
 cuda = "12.0"
-git-tree-sha1 = "8ffad14b6283cfaaf6edca6d865456d890e4c969"
+git-tree-sha1 = "b74ef29719ca6a4d9ac235aba67d00358d03a4e5"
 lazy = true
 os = "windows"
 
     [[CUTENSOR.download]]
-    sha256 = "5842c269ee14ba43083c28285675c184bac4ffddc9c29f876d428528fc109ec8"
-    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.8.1+1/CUTENSOR.v2.8.1.x86_64-w64-mingw32-cuda+12.0.tar.gz"
+    sha256 = "2e19b147e3a76179631366543d4c411ec8d87a96bd51c544282211763f62c97d"
+    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.x86_64-w64-mingw32-cuda+12.0.tar.gz"
 [[CUTENSOR]]
 arch = "x86_64"
 cuda = "13.0"
-git-tree-sha1 = "22334324b0ed19f6387aa1f0d1fb691a44997729"
+git-tree-sha1 = "ecc0386a46bb906a2f03e5617159dc90169d1b30"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUTENSOR.download]]
-    sha256 = "7c0b7d1000b212bf297caf94b2f03f2f895887f0beaf8d1a4ec4602c426b7feb"
-    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.8.1+1/CUTENSOR.v2.8.1.x86_64-linux-gnu-cuda+13.0.tar.gz"
+    sha256 = "931fc25186ad99de85d480049e371250e9d8cc33ecafa097d796f23cf1e898e1"
+    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.x86_64-linux-gnu-cuda+13.0.tar.gz"
 [[CUTENSOR]]
 arch = "aarch64"
 cuda = "13.0"
-git-tree-sha1 = "f55f089b675f60fd0c6c84c5abe8de7d77a196ac"
+git-tree-sha1 = "d0f71f69a255642f475a0ba3fe19113d463e55a9"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUTENSOR.download]]
-    sha256 = "75bcaf0ea400b3cc0ebacb163c47b5d866bb500122cfb892c7606da93bed4100"
-    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.8.1+1/CUTENSOR.v2.8.1.aarch64-linux-gnu-cuda+13.0.tar.gz"
+    sha256 = "4c251883b0e37fe13c2ca27a18cb96bac4370e1aacf58cd07fec1326a187a8eb"
+    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.aarch64-linux-gnu-cuda+13.0.tar.gz"
 [[CUTENSOR]]
 arch = "x86_64"
 cuda = "13.0"
-git-tree-sha1 = "35250602571d46ad582a1b6fe36ea4275e293694"
+git-tree-sha1 = "fbb6289de48026265f1142036cc5e2301dd27794"
 lazy = true
 os = "windows"
 
     [[CUTENSOR.download]]
-    sha256 = "76f0158103f8ec835e7cab00be94be63176021d4c0c18b1cdc21f056e91b8c10"
-    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.8.1+1/CUTENSOR.v2.8.1.x86_64-w64-mingw32-cuda+13.0.tar.gz"
+    sha256 = "29ce2393c8a55ef92fc9e42230df9dffa4596e9017de28a37749e26845937b5c"
+    url = "https://github.com/JuliaBinaryWrappers/CUTENSOR_jll.jl/releases/download/CUTENSOR-v2.9.0+0/CUTENSOR.v2.9.0.x86_64-w64-mingw32-cuda+13.0.tar.gz"
